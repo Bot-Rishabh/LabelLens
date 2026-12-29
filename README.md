@@ -2,6 +2,12 @@
 
 **An AI-powered food label intelligence assistant that helps people understand what they're really eating.**
 
+🌐 **Live Demo:** https://thelabellens.vercel.app
+
+📦 **GitHub Repository:** https://github.com/Bot-Rishabh/LabelLens
+
+---
+
 LabelLens makes packaged food labels easier to understand. By combining document intelligence and large language models, it extracts nutritional information and explains ingredients, allergens, and product claims in a simple, accessible way.
 
 ## The Problem
