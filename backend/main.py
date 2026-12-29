@@ -34,9 +34,12 @@ app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         "http://localhost:5173",
-        "https://thelabellens-kvek4payh-rishabhburnwal090-2536s-projects.vercel.app",
         "https://thelabellens.vercel.app",
     ],
+    allow_origin_regex=(
+        r"https://thelabellens-[a-z0-9-]+-"
+        r"rishabhburnwal090-2536s-projects\.vercel\.app"
+    ),
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
