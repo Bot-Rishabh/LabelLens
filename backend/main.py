@@ -6,9 +6,7 @@ import re
 import time
 import zipfile
 import urllib.request
-from pathlib import Path
 
-from dotenv import load_dotenv
 from fastapi import FastAPI, File, HTTPException, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
 from sarvamai import SarvamAI
@@ -18,10 +16,7 @@ from sarvamai import SarvamAI
 # 1. CONFIGURATION
 # ==========================================
 
-ROOT_DIR = Path(__file__).resolve().parent.parent
-load_dotenv(ROOT_DIR / ".env")
-
-API_KEY = os.getenv("SARVAM_API_KEY")
+API_KEY = os.environ.get("SARVAM_API_KEY")
 print("SARVAM API KEY LOADED:", bool(API_KEY))
 
 app = FastAPI(title="LabelLens API")
