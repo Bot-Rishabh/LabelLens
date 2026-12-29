@@ -22,6 +22,7 @@ ROOT_DIR = Path(__file__).resolve().parent.parent
 load_dotenv(ROOT_DIR / ".env")
 
 API_KEY = os.getenv("SARVAM_API_KEY")
+print("SARVAM API KEY LOADED:", bool(API_KEY))
 
 app = FastAPI(title="LabelLens API")
 
