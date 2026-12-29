@@ -32,7 +32,11 @@ app = FastAPI(title="LabelLens API")
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173"],
+    allow_origins=[
+        "http://localhost:5173",
+        "https://thelabellens-kvek4payh-rishabhburnwal090-2536s-projects.vercel.app",
+        "https://thelabellens.vercel.app",
+    ],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
